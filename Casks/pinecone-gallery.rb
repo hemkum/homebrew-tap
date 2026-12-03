@@ -1,6 +1,6 @@
 cask "pinecone-gallery" do
-  version "1.0.0"
-  sha256 "d308508df933e57fd934ab5e90f3ea75a8ba9d7613d00e407ecedf08967b21bb"
+  version "1.0.1"
+  sha256 "ec1ff2d5dc1e61648ef557906c54a7302adf808b1b4c0c7ac2b4e7063d913c07"
 
   url "https://github.com/hemkum/pinecone-gallery/releases/download/v#{version}/PineconeGallery-#{version}.zip"
   name "Pinecone Gallery"
