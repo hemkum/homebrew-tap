@@ -1,6 +1,6 @@
 cask "pinecone-gallery" do
   version "1.0.0"
-  sha256 "8b34833783fb83608655d5db1b13bc195be45532a73cd0408f6d2f7b9632bf48"
+  sha256 "d308508df933e57fd934ab5e90f3ea75a8ba9d7613d00e407ecedf08967b21bb"
 
   url "https://github.com/hemkum/pinecone-gallery/releases/download/v#{version}/PineconeGallery-#{version}.zip"
   name "Pinecone Gallery"
@@ -10,13 +10,6 @@ cask "pinecone-gallery" do
   depends_on macos: ">= :ventura"
 
   app "Pinecone Gallery.app"
-
-  # The app is open source but not notarized; clear the quarantine flag so
-  # the first launch isn't blocked by Gatekeeper.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Pinecone Gallery.app"]
-  end
 
   zap trash: [
     "~/Library/Preferences/io.github.hemkum.pinecone-gallery.plist",
